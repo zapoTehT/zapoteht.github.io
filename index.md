@@ -3,9 +3,13 @@ layout: default
 title: Home
 ---
 
-Challenging myself to write ~1k words a day for the month of September. The work will be minimally editted so expect the worst quality possible. Stories are connected but things will be written out of order and stuff will most definitely contradict each other cause I haven't planned anything.
+Writing.
 
 Point and laugh at me.
+
+### [Animal Farm](writing/animal-farm.md)
+
+*17 December 2026*
 
 ### [A New Hope](writing/a-new-hope.md)
 
